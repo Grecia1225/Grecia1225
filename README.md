@@ -16,7 +16,7 @@
 
 - 🥇 **Winner, BITS Pilani Autown '25** (national-level hackathon, cybersecurity track) with CyberShield
 - 🥇 **Winner, Savishkar Hackathon** (college level)
-- 🎯 Selected for **Smart India Hackathon (SIH)** · 10 hackathons entered, 2 won
+- 🎯 Selected for **Smart India Hackathon (SIH)**
 - 🎓 Selected for the **Innomatics Research Labs** program through my OMR Evaluation System
 - 💼 **Machine Learning Intern**, GenZ Education Wing (2026) · **Web Development Intern**, Plasmid (2025)
 - 🎨 **Design Team Lead**, The Literature Club · Member of GDGC (App Development) and IEEE (Social Media Team)
