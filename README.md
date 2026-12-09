@@ -86,6 +86,8 @@ A digital battery-traceability concept for battery identity, health, lifecycle h
   <img src="https://img.shields.io/badge/Firebase-E63946?style=flat&logo=firebase&logoColor=white" alt="Firebase"/>
   <img src="https://img.shields.io/badge/Figma-E63946?style=flat&logo=figma&logoColor=white" alt="Figma"/>
   <img src="https://img.shields.io/badge/Git-E63946?style=flat&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Node.js-E63946?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/React-E63946?style=flat&logo=react&logoColor=white" alt="React"/>
 </p>
 
 ---
